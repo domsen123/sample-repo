@@ -12,3 +12,9 @@ Small TypeScript sample project used as a sandbox-run target.
 ## Thank you
 
 - domsen123
+
+## Just for Fun
+
+Why do TypeScript developers always carry an umbrella?
+
+Because there's always a chance of *type* errors! ☔
